@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+
+# Kaggle dataset and generated model bundle are local artifacts.
+data/creditcard.csv
+models/*.joblib
